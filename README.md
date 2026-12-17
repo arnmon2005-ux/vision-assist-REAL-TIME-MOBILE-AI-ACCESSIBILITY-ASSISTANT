@@ -154,6 +154,18 @@ GitHub: [Real-Time Mobile AI Accessibility Assistant](https://github.com/arnmon2
 Watch the complete project demonstration:
 
 [▶ Watch AI Accessibility Assistant Demo](demo/AI%20Accessibility%20Assistant%20-%20Demo.mp4)
+
+## 13. Application Screenshots
+
+### Home Page
+![Home Page](screenshots/home-page.png)
+
+### AI Image Description
+![AI Description](screenshots/ai-description.png)
+
+### Voice Interaction
+![Voice Output](screenshots/voice-output.png)
+
 ---
 
 *Developed as an academic AI accessibility project.*

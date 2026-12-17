@@ -149,6 +149,11 @@ Brainware University
 
 GitHub: [Real-Time Mobile AI Accessibility Assistant](https://github.com/arnmon2005-ux/vision-assist-REAL-TIME-MOBILE-AI-ACCESSIBILITY-ASSISTANT)
 
+## 12. Project Demonstration
+
+Watch the complete project demonstration:
+
+[▶ Watch AI Accessibility Assistant Demo](demo/AI%20Accessibility%20Assistant%20-%20Demo.mp4)
 ---
 
 *Developed as an academic AI accessibility project.*

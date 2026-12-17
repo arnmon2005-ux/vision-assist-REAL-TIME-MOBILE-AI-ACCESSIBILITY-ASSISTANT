@@ -161,11 +161,10 @@ Watch the complete project demonstration:
 ![Home Page](screenshots/home-page.png)
 
 ### AI Image Description
-![AI Description](screenshots/ai-description.png)
+![AI Description](screenshots/ai-description1.png)
 
-### Voice Interaction
-![Voice Output](screenshots/voice-output.png)
-
+### AI Output Result
+![AI Output](screenshots/ai-output-result.png)
 ---
 
 *Developed as an academic AI accessibility project.*
